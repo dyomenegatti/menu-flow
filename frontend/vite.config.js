@@ -7,5 +7,11 @@ export default defineConfig({
   test: {
     globals: true,
     environment: 'jsdom',
+    server: {
+      deps: {
+        // permite montar componentes do Vuetify nos testes (ele importa arquivos .css)
+        inline: ['vuetify'],
+      },
+    },
   },
 })
