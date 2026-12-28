@@ -15,6 +15,7 @@ const lightTheme = {
     secondary: '#1F6F5C',
 
     text: '#1B1E24',
+    border: '#BDBDBD',
 
     success: '#2F9E58',
     warning: '#E9A23B',

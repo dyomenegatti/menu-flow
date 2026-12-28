@@ -140,7 +140,7 @@ class OrderService
 
     public function changeStatus(Order $order, OrderStatus $next): Order
     {
-        if(! $order->status->canTransitionTo($next)) {
+        if(! $order->status->canTransitionTo($next, $order->type)) {
             throw ValidationException::withMessages([
                 'status' => "Não é possível alterar o pedido de '{$order->status->value}' para '{$next->value}'.",
             ]);
